@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+
+# Build artifacts (contains embedded API keys - never push!)
+dist/
+build/
+*.spec.bak
+
+# Virtual environment
+venv/
+
+# Logs
+crash.log
